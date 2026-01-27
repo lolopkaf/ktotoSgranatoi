@@ -8,3 +8,15 @@
     margin: 0;
     box-sizing: inherit;
 }
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    font-family: 'Sixtyfour Convergence', sans-serif;
+}
+main {
+    padding: 40px 20px; 
+    min-height: 70vh;  
+    line-height: 1.6;  
+    font-family: sans-serif;
+}
